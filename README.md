@@ -6,7 +6,7 @@ Quantification of dopamine receptor (*Drd1*, *Drd2*) expression in *Aif1*/Iba1-p
 
 This analysis was designed to **supplement an RNAscope experiment** in which microglia were identified using Iba1 as the sole marker. To allow a direct comparison with those results, the sequencing analysis deliberately uses the same criterion: any cell with detectable *Aif1* (the gene encoding Iba1) expression is treated as Iba1-positive, and the proportion of these cells expressing *Drd1* and/or *Drd2* is counted.
 
-Because of this, the scripts do **not** use the atlases' transcriptomic cell type annotations to define microglia. This is intentional, so that the cell population matches the one identified by RNAscope as closely as possible. See [Interpretation notes](#interpretation-notes) for the implications.
+Because of this, the scripts do **not** use the atlases' transcriptomic cell type annotations to define microglia. This is intentional, so that the cell population matches the one identified by RNAscope as closely as possible.
 
 ## Datasets
 
