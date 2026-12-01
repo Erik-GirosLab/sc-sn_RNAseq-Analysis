@@ -1,10 +1,10 @@
 # sc-sn_RNAseq-Analysis
 
-Quantification of dopamine receptor (*Drd1*, *Drd2*) expression in *Aif1*/Iba1-positive cells of the mouse striatum and motor cortex, using two publicly available whole-brain single-cell and single-nucleus RNA-seq atlases.
+Quantification of dopamine receptor (*Drd1*, *Drd2*) expression in *Aif1*-positive cells of the mouse striatum and motor cortex, using two publicly available whole-brain single-cell and single-nucleus RNA-seq atlases. **NOTE: Although the script uses the appropriate Ensembl gene ID for *Aif1*, it renames the gene to IBA1 (which is the protein encoded by *Aif1*) for its outputs. Thus when reading the script, IBA1 is only ever refering to the underlying gene *Aif1***
 
 ## Purpose
 
-This analysis was designed to **supplement an RNAscope experiment** in which microglia were identified using Iba1 as the sole marker. To allow a direct comparison with those results, the sequencing analysis deliberately uses the same criterion: any cell with detectable *Aif1* (the gene encoding Iba1) expression is treated as Iba1-positive, and the proportion of these cells expressing *Drd1* and/or *Drd2* is counted.
+This analysis was designed to **supplement an RNAscope experiment** in which microglia were identified using Aif1 as the sole marker. To allow a direct comparison with those results, the sequencing analysis deliberately uses the same criterion: any cell with detectable *Aif1* expression is treated as Aif1-positive, and the proportion of these cells expressing *Drd1* and/or *Drd2* is counted.
 
 Because of this, the scripts do **not** use the atlases' transcriptomic cell type annotations to define microglia. This is intentional, so that the cell population matches the one identified by RNAscope as closely as possible.
 
